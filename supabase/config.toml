@@ -1,0 +1,4 @@
+project_id = "ymqpxzmqpedhonsklctg"
+
+[functions.telegram-notify]
+verify_jwt = false

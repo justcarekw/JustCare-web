@@ -1,0 +1,1 @@
+UPDATE site_settings SET value = '{"service-card":{"color":"#000000","titleFontSize":"10"},"book-choose-service":{},"featured-badge":{"badgeIcon":"⭐"}}' WHERE key = 'visual_overrides:/book';

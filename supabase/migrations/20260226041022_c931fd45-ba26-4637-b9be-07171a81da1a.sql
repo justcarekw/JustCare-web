@@ -1,0 +1,1 @@
+ALTER TABLE public.business_hours ADD COLUMN excluded_times jsonb NOT NULL DEFAULT '[]'::jsonb;

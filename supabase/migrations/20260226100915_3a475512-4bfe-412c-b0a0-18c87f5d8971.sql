@@ -1,0 +1,1 @@
+DROP FUNCTION public.create_public_booking(text, text, uuid, uuid, date, time, numeric, integer, text, text, uuid[]);

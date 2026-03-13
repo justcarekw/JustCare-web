@@ -1,0 +1,1 @@
+ALTER TABLE public.bookings ADD COLUMN telegram_notified_at timestamptz DEFAULT NULL;
